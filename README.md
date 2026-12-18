@@ -39,7 +39,7 @@ I'm always interested in connecting with fellow students, developers, and techno
 
 GitHub: Asfand Ali
 LinkedIn: Connect with me
-Email: YOUR-EMAIL-ADDRESS
+Email: bc240218142aal@vu.edu.pk
 
 ⭐ "Learning never stops. Every line of code is a step toward becoming better."
 
